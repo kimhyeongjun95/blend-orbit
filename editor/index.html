@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blend Orbit</title>
+<link rel="stylesheet" href="view.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg>Blend Orbit</div>
+  <select id="layer" hidden></select>
+  <button id="wire" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 4l16 16M4 20 20 4"/></svg><span>Wireframe</span></button>
+</header>
+<main>
+  <div id="status" role="status"><progress></progress></div>
+  <div id="tools" hidden>
+    <button id="front">Front</button><button id="top">Top</button>
+    <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m11-5v5h-5"/></svg><span>Fit</span></button>
+  </div>
+</main>
+<footer><span id="format"></span><output id="count"></output></footer>
+</body>
+</html>

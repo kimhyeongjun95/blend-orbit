@@ -1,0 +1,17 @@
+{
+  "name": "blend-orbit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --platform=browser --target=chrome120 --minify --legal-comments=inline --outfile=editor/app.js",
+    "test": "node --test checks/formats.mjs"
+  },
+  "dependencies": {
+    "fzstd": "0.1.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2"
+  }
+}

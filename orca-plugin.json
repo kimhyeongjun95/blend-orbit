@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "id": "blend-orbit",
+  "name": "Blend Orbit",
+  "version": "0.1.0",
+  "description": "Preview Blender meshes and self-contained GLB models in Orca. Orbit, zoom and isolate collections without leaving the editor.",
+  "repository": "https://github.com/kimhyeongjun95/blend-orbit",
+  "license": "MIT",
+  "icon": "icon.png",
+  "author": { "name": "kimhyeongjun95" },
+  "engines": { "orca": ">=1.4.318" },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "customEditors": [{
+      "id": "blend-orbit",
+      "title": "Blend Orbit",
+      "extensions": [".blend", ".glb"],
+      "contentKind": "bytes",
+      "priority": "default",
+      "entry": "editor/index.html",
+      "frame": "isolated"
+    }]
+  }
+}
