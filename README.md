@@ -1,16 +1,28 @@
 # Blend Orbit
 
-Open a Blender mesh or a self-contained binary glTF file in an Orca editor tab. Drag to orbit, scroll to zoom and right-drag to pan. Pick a collection to isolate it. Use Front, Top, Fit and Wireframe to inspect the model.
+Preview Blender `.blend` files and self-contained glTF `.glb` models in an Orca tab. No Blender installation is required.
+
+![A Blender robot model open in Blend Orbit](images/cover.png)
 
 ## Install
 
-Use Orca 1.4.318 or later with WebGL 2 enabled.
+[Open Blend Orbit in the Orca marketplace](https://orca.dev/plugins/kimhyeongjun95/blend-orbit) and choose **Open in Orca**. Requires Orca 1.4.318 or later and WebGL 2.
+
+Or install from the command line:
 
 ```sh
-orca plugin install kimhyeongjun95/blend-orbit@v0.1.0
+orca plugin install kimhyeongjun95/blend-orbit@v0.1.1
 ```
 
-Review the sandboxed editor permission in Orca, then open a `.blend` or `.glb` file in the workspace. The editor reads the open document, follows replacements on disk and sends no edits. It requests no additional host capabilities. The JavaScript dependencies are bundled. No Blender process or remote rendering service is required.
+Review the editor permission, then open a `.blend` or `.glb` file. The viewer reads only the open document and refreshes when the file changes on disk. It sends no edits and uses no remote rendering service.
+
+## Inspect a model
+
+Drag to orbit, scroll to zoom and right-drag to pan. Use **Front** or **Top** for a fixed view and **Fit** to frame the model.
+
+Choose a Blender collection to hide the other meshes. Here, **Helmet** isolates the robot’s head and **Wireframe** reveals the mesh edges.
+
+![Helmet collection in wireframe view](images/wire.png)
 
 ## File support
 
@@ -28,7 +40,7 @@ npm ci
 npm test
 npm run build
 stage=$(mktemp -d)
-cp -R editor orca-plugin.json icon.png "$stage/"
+cp -R editor images orca-plugin.json icon.png "$stage/"
 orca plugin check "$stage"
 orca plugin test "$stage"
 orca plugin dev load "$stage"

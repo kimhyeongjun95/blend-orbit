@@ -2,11 +2,22 @@
   "manifestVersion": 2,
   "id": "blend-orbit",
   "name": "Blend Orbit",
-  "version": "0.1.0",
-  "description": "Preview Blender meshes and self-contained GLB models in Orca. Orbit, zoom and isolate collections without leaving the editor.",
+  "version": "0.1.1",
+  "description": "Open Blender (.blend) and embedded glTF (.glb) files in a 3D viewer inside Orca. Isolate collections or inspect wireframes without launching Blender.",
   "repository": "https://github.com/kimhyeongjun95/blend-orbit",
   "license": "MIT",
   "icon": "icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Blend Orbit showing a 3D orange robot from a Blender file in the Orca editor."
+  },
+  "screenshots": [
+    {
+      "path": "images/wire.png",
+      "alt": "The robot’s Helmet collection shown on its own with Wireframe enabled.",
+      "caption": "Select a Blender collection and turn on Wireframe to inspect its geometry."
+    }
+  ],
   "author": { "name": "kimhyeongjun95" },
   "engines": { "orca": ">=1.4.318" },
   "execution": "sandboxed-ui",
